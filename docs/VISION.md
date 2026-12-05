@@ -1,4 +1,4 @@
-# Hirai — founder intent
+# Hiraeth — founder intent
 
 Status: foundation draft, 2026-12-05. Records the direction expressed by the Architect; technical proposals elsewhere remain subject to review.
 

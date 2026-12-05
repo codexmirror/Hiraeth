@@ -1,8 +1,8 @@
-# Hirai
+# Hiraeth
 
 **A persistent AI entity with a place of its own.**
 
-Hirai is a local-first research project exploring artificial individuality through a functional virtual world. Its first goal is one interactive room and one persistent entity that can perceive, communicate, act and change its environment using a locally running language model.
+Hiraeth is a local-first research project exploring artificial individuality through a functional virtual world. Its first goal is one interactive room and one persistent entity that can perceive, communicate, act and change its environment using a locally running language model.
 
 The room is not a themed chat interface. Its state must make a verifiable difference to what the entity can perceive, remember and do. Some objects may become functional parts of its cognitive system.
 
@@ -21,6 +21,6 @@ Foundation planning only. No application, working entity, model integration or d
 | [Evaluation](docs/EVALUATION.md) | Evidence and causal world-binding tests |
 | [Research agenda](docs/RESEARCH.md) | Future hypotheses, not current capabilities |
 
-Hirai should reuse suitable local infrastructure from the existing AI Systems Factory through explicit, verified interfaces rather than rebuild its runtime management. Integration is subject to review. This public repository contains no private Factory implementation or host configuration.
+Hiraeth should reuse suitable local infrastructure from the existing AI Systems Factory through explicit, verified interfaces rather than rebuild its runtime management. Integration is subject to review. This public repository contains no private Factory implementation or host configuration.
 
 The immediate milestone is a real interactive room, a real local model and an independently persistent entity. Not a terminal-only demo, a scripted avatar or a claim of consciousness.

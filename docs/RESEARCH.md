@@ -28,7 +28,7 @@ These are dimensions of investigation, not a claim that one inevitably produces 
 
 ## Research anchors to verify before adoption
 
-The following are literature starting points, not a literature review or evidence of applicability to Hirai: Extended Mind (Clark and Chalmers), Generative Agents (Park et al.), Voyager, Contrastive Activation Addition, Persona Vectors, offline agent memory consolidation. Review primary papers and implementations, counterevidence and current engine capabilities before designing a dependent experiment.
+The following are literature starting points, not a literature review or evidence of applicability to Hiraeth: Extended Mind (Clark and Chalmers), Generative Agents (Park et al.), Voyager, Contrastive Activation Addition, Persona Vectors, offline agent memory consolidation. Review primary papers and implementations, counterevidence and current engine capabilities before designing a dependent experiment.
 
 ## Research discipline
 

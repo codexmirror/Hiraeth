@@ -1,6 +1,6 @@
 # Agent instructions
 
-Applies to Claude Code, Codex and other contributors working in this repository. Hirai is the product/project name used here; the repository may retain its existing GitHub name.
+Applies to Claude Code, Codex and other contributors working in this repository. Hiraeth is the project name.
 
 ## Read before working
 

@@ -4,7 +4,7 @@ Status: HYPOTHESIS / design proposal. No implementation or accepted interface im
 
 ## System boundary
 
-Hirai owns the virtual-world domain. Existing authorized local infrastructure should remain responsible for model discovery, runtime lifecycle, execution admission and physical resource limits where applicable. Integrate via a narrow adapter only after inspecting the actual upstream contract and runtime evidence. A public repo must not embed private upstream internals or depend on undocumented privileged access.
+Hiraeth owns the virtual-world domain. Existing authorized local infrastructure should remain responsible for model discovery, runtime lifecycle, execution admission and physical resource limits where applicable. Integrate via a narrow adapter only after inspecting the actual upstream contract and runtime evidence. A public repo must not embed private upstream internals or depend on undocumented privileged access.
 
 A viable initial candidate is a small Python web application, transactional SQLite persistence and a simple browser-based 2D room. These are reversible choices, not a mandate to create a duplicate control plane. Decide the authoritative state owner, process placement and runtime adapter at the Genesis implementation gate. Only one owner may commit any given domain transition.
 
